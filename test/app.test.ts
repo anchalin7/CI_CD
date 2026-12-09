@@ -42,7 +42,7 @@ test('GET /api/health returns a healthy response', async () => {
 });
 
 test('GET /api/version return the current version', async () => {
-    const response = await fetch('${baseUrl}/api/version');
+    const response = await fetch(`${baseUrl}/api/version`);
 
     assert.equal(response.status, 200);
     assert.deepEqual(await response.json(), {
